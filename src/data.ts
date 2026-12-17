@@ -18,7 +18,7 @@ export const projects: Project[] = [
   text:'Sistema hipotético de gestión de visitantes, eventos y colecciones, con información pública y acceso administrativo por roles.',
   detail:'Proyecto del curso de Requerimientos del Software en el Tecnológico de Costa Rica, con el Museo Histórico Cultural Juan Santamaría como caso de estudio. Frontend en Vue 3 y Vite, backend en Django REST Framework con SQLite y documentación de la API en español e inglés. No es un sistema oficial del museo.',
   tags:['Vue 3','Django REST','SQLite','Documentación']},
- {title:'María Digital',repo:'Maria_Digital',url:gh('Maria_Digital'),kind:'Flutter · Android e iOS',status:'Prototipo informativo',lang:'Dart',featured:true,areas:['software'],
+ {title:'María Digital',repo:'Maria_Digital',live:'CAPTURA DE LA APP EN EJECUCIÓN (WEB) · GPS SIMULADO',url:gh('Maria_Digital'),kind:'Flutter · Android e iOS',status:'Prototipo informativo',lang:'Dart',featured:true,areas:['software'],
   text:'Taxímetro GPS offline-first y de bajo consumo, pensado para Costa Rica, con medidor acumulativo y mapa offline opcional.',
   detail:'Mide el viaje con el GPS del teléfono sin Internet ni cuenta, calcula el importe con aritmética entera y guarda el historial solo en el dispositivo. Es un prototipo informativo: no es un taxímetro oficial ni está certificado por ninguna autoridad.',
   tags:['Flutter','Dart','GPS','Offline-first']},
