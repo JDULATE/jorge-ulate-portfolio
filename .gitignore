@@ -1,0 +1,17 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.local
+*.tsbuildinfo
+# Material de investigación de terceros y reportes locales: no se publica
+research/reference-*.png
+research/reference-*.json
+research/original.html
+research/portrait-cutout.png
+research/lighthouse-*
+research/inspect-reference.mjs
+research/reference-*.md
+research/rea-observation-summary.json
+research/final-*.png
+research/*.png

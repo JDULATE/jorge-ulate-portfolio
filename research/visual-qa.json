@@ -1,0 +1,35 @@
+[
+  {
+    "name": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "http": 200,
+    "horizontalOverflow": false,
+    "images": [],
+    "internalRoute": "http://127.0.0.1:4180/#/work/software"
+  },
+  {
+    "name": "tablet",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "http": 200,
+    "horizontalOverflow": false,
+    "images": [],
+    "internalRoute": "http://127.0.0.1:4180/#/work/software"
+  },
+  {
+    "name": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http": 200,
+    "horizontalOverflow": false,
+    "images": [],
+    "internalRoute": "http://127.0.0.1:4180/#/work/software"
+  }
+]
